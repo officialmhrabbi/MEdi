@@ -1,0 +1,121 @@
+/* Childcare & ABA therapy page: builds on home.css + telehealth.css + home-care.css */
+
+.ca-visual img {
+  object-position: 55% 40%;
+}
+
+/* ---------- Service splits ---------- */
+
+.ca-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4rem);
+}
+
+.ca-split__lede {
+  margin-top: 1rem;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.ca-split__media img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 78%;
+  border-radius: 24px;
+}
+
+/* ---------- Childcare options ---------- */
+
+.ca-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.ca-options li {
+  padding: 1.25rem;
+  border: 1px solid var(--gray-200);
+  border-radius: 14px;
+  box-shadow: var(--shadow-xs);
+}
+
+.ca-options .icon {
+  width: 24px;
+  height: 24px;
+  margin-bottom: 0.75rem;
+  color: var(--blue-600);
+}
+
+.ca-options h3 {
+  margin-bottom: 0.25rem;
+  font-size: 1.0625rem;
+}
+
+/* ---------- Support by age ---------- */
+
+.ca-ages {
+  margin-top: clamp(3rem, 6vw, 4.5rem);
+}
+
+.ca-ages__title {
+  margin-bottom: 1.25rem;
+  font-size: 1.5rem;
+  letter-spacing: -0.015em;
+  text-align: center;
+}
+
+.ca-ages .hc-panel {
+  align-items: start;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.ca-ages .hc-panel h4 {
+  color: var(--gray-900);
+  font-size: 1rem;
+}
+
+.ca-ages .hc-checks {
+  margin: 1rem 0 0;
+}
+
+.ca-ages .btn {
+  margin-top: 1.5rem;
+}
+
+/* ---------- Review ---------- */
+
+.ca-review {
+  max-width: 800px;
+  margin-inline: auto;
+}
+
+.ca-review blockquote {
+  font-size: 1.25rem;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 960px) {
+  .ca-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ca-split__media img {
+    aspect-ratio: 1;
+  }
+}
+
+@media (max-width: 640px) {
+  .cta__panel--simple {
+    padding-bottom: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .ca-options {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
