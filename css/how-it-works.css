@@ -1,0 +1,43 @@
+/* How it works page: builds on home.css + telehealth.css + home-care.css + childcare-aba.css */
+
+.hiw-steps {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.hiw-steps li {
+  background: #FFFFFF;
+}
+
+.hiw-need {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.hiw-need li {
+  background: #FFFFFF;
+}
+
+/* The FAQ follows a tinted section here, so it needs its top padding back */
+#faq.hc-faq-section {
+  padding-top: var(--section-y, clamp(4rem, 8vw, 6rem));
+}
+
+.ca-options p a {
+  display: inline-block;
+  margin-top: 0.25rem;
+  color: var(--blue-600);
+  font-weight: 600;
+}
+
+@media (max-width: 960px) {
+  .hiw-steps,
+  .hiw-need {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .hiw-steps,
+  .hiw-need {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
