@@ -1,0 +1,31 @@
+/* Home visits page: builds on home.css + telehealth.css + home-care.css + childcare-aba.css */
+
+.hv-services {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 1080px;
+  margin-inline: auto;
+}
+
+.hv-boroughs {
+  margin: 0;
+  padding: 0.5rem 1.5rem;
+  background: #FFFFFF;
+  border: 1px solid var(--gray-200);
+  border-radius: 16px;
+}
+
+.hv-boroughs li:last-child {
+  border-bottom: 0;
+}
+
+@media (max-width: 960px) {
+  .hv-services {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .hv-services {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
