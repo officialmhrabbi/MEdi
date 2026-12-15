@@ -1,0 +1,7 @@
+/* Nurse line page: builds on home.css + telehealth.css + home-care.css + childcare-aba.css + home-visits.css */
+
+.nl-hero .nurse__visual {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
