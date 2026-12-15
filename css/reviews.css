@@ -1,0 +1,40 @@
+/* Reviews page: builds on home.css + shared page styles */
+
+.rv-hero .section__head {
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+.rv-stats {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  list-style: none;
+  margin: 2.5rem auto 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.rv-stats li {
+  min-width: 160px;
+  padding: 1.25rem 1.5rem;
+  text-align: center;
+  background: #FFFFFF;
+  border: 1px solid var(--gray-200);
+  border-radius: 16px;
+}
+
+.rv-stats strong {
+  display: block;
+  font-size: 2rem;
+  line-height: 1.1;
+}
+
+.rv-stats span {
+  color: var(--gray-600);
+  font-size: 0.875rem;
+}
+
+.rv-hero + .stories .reviews {
+  row-gap: 1.5rem;
+}
